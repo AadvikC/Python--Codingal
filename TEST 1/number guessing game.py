@@ -31,8 +31,8 @@ elif guess = <40 and >45:
     print("So close")
 else:
     print("Try again.")
-guess=int(input("Guess my secret integer between 1 and 50"))
-if guess == 43:
+5thguess=int(input("Guess my secret integer between 1 and 50"))
+if 5thguess == 43:
     print("You got it!")
         ( end", ")
 else:
