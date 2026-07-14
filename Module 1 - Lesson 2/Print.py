@@ -1,0 +1,5 @@
+print("Hello world!")
+print(6)
+print("Hello I love playing football",8)
+print("I live in the united kingdom\n")
+print("I hate basketball",end="*")
